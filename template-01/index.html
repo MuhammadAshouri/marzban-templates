@@ -24,6 +24,17 @@
         let expireDateVar = expireDateInit.includes( "∞" ) ? "∞" : localStorage.getItem( "lang" ) == "fa" ? new Date( expireDateInit ).toLocaleString( "fa-IR-u-nu-latn" ).replace( ",", " " ) : expireDateInit;
         let appsJson = {
             IOS: {
+                Ghostlane: {
+                    url: [
+                        {
+                            name: "IOS 15+",
+                            url: "https://apps.apple.com/app/id6795355210",
+                            best: false,
+                        },
+                    ],
+                    tutorial: "",
+                    autoImport: "ghostlane://add/",
+                },
                 SingBox: {
                     url: [
                         {
@@ -92,6 +103,22 @@
                 },
             },
             Android: {
+                Ghostlane: {
+                    url: [
+                        {
+                            name: "GooglePlay",
+                            url: "https://play.google.com/store/apps/details?id=org.proofkit.app",
+                            best: false,
+                        },
+                        {
+                            name: "APK",
+                            url: "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-universal.apk",
+                            best: false,
+                        },
+                    ],
+                    tutorial: "",
+                    autoImport: "ghostlane://add/",
+                },
                 SingBox: {
                     url: [
                         {
@@ -159,6 +186,17 @@
                 },
             },
             Windows: {
+                Ghostlane: {
+                    url: [
+                        {
+                            name: "",
+                            url: "https://github.com/ghostlane-project/ghostlane/releases/latest/download/Ghostlane-win-x64.exe",
+                            best: false,
+                        },
+                    ],
+                    tutorial: "",
+                    autoImport: "ghostlane://add/",
+                },
                 SingBox: {
                     url: [
                         {
